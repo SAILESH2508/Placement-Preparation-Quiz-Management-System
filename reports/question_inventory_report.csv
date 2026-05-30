@@ -1,0 +1,35 @@
+--- APTITUDE QUESTIONS ---
+ID,Category,Difficulty,Question,Option A,Option B,Option C,Option D,Correct Option,Explanation
+1,Quantitative Aptitude,Easy,A train running at the speed of 60 km/hr crosses a pole in 9 seconds. What is the length of the train?,120 metres,180 metres,324 metres,150 metres,150 metres,Length = Speed * Time. Speed = 60 * (5/18) m/sec = 50/3 m/sec. Time = 9 seconds. Length = (50/3) * 9 = 150 metres.
+2,Quantitative Aptitude,Medium,"A, B and C can do a piece of work in 20, 30 and 60 days respectively. In how many days can A do the work if he is assisted by B and C on every third day?",12 days,15 days,16 days,18 days,15 days,"A's 2 days work = 2/20 = 1/10. Work done by A, B, C on 3rd day = 1/20 + 1/30 + 1/60 = 6/60 = 1/10. Total work in 3 days = 1/10 + 1/10 = 1/5. Thus, 5 * 3 = 15 days needed."
+3,Quantitative Aptitude,Hard,Find the probability that a leap year selected at random will contain 53 Sundays.,1/7,2/7,3/7,5/7,2/7,"A leap year has 366 days = 52 weeks and 2 extra days. These 2 extra days can be (Sat,Sun), (Sun,Mon), (Mon,Tue)... There are 7 combinations. Two combinations have Sundays. Probability is 2/7."
+4,Logical Reasoning,Easy,"Point to a lady, Anil said, 'She is the daughter of the woman who is the mother of the husband of my mother'. Who is the lady to Anil?",Aunt,Sister,Grandmother,Mother,Aunt,"Anil's mother's husband is Anil's father. Father's mother is grandmother. Grandmother's daughter is father's sister, which makes her Anil's aunt."
+5,Logical Reasoning,Medium,"If 'PRODIGY' is coded as 'RTQFKIa', then how is 'COBALT' coded?",EQDCKV,DQDBNV,EPDCNV,EQDCNV,EQDCNV,"The code shifts letters by +2 positions in the alphabet: C(+2)->E, O(+2)->Q, B(+2)->D, A(+2)->C, L(+2)->N, T(+2)->V. Hence, EQDCNV."
+6,Logical Reasoning,Hard,"Look at this series: 7, 10, 8, 11, 9, 12, ... What number should come next?",7,10,12,13,10,"This is an alternating addition and subtraction series. First, 3 is added, then 2 is subtracted. (7+3=10, 10-2=8, 8+3=11, 11-2=9, 9+3=12, 12-2=10)."
+7,Verbal Ability,Easy,Choose the word that is most nearly opposite in meaning to: 'ANOMALOUS',Normal,Vague,Irregular,Hostile,Normal,"Anomalous means deviating from what is standard, normal, or expected. Its opposite is normal."
+8,Verbal Ability,Medium,Identify the correct passive voice of: 'The chef cooked the fine meal.',The fine meal was cooked by the chef.,The fine meal is cooked by the chef.,The fine meal had been cooked by the chef.,The fine meal cooked the chef.,The fine meal was cooked by the chef.,"Passive voice of simple past (cooked) uses 'was/were + past participle (cooked)'. Meal is singular, so 'was cooked by the chef'."
+9,Verbal Ability,Hard,Read the sentence to find if there is any grammatical error: 'Neither of the two candidates who had applied for the job were selected.',Neither of the two,candidates who had applied,for the job were selected,No error,for the job were selected,"The subject is 'Neither', which is singular. Thus, it should be 'was selected' instead of 'were selected'. Error lies in the third option."
+
+--- TECHNICAL QUIZ QUESTIONS ---
+ID,Difficulty,Question,Option A,Option B,Option C,Option D,Correct Option,Marks
+1,Easy,Which of the following is not a valid identifier in Python?,val_1,_val,1_val,val,1_val,1
+2,Easy,What is the correct syntax to output 'Hello World' in Python?,print('Hello World'),echo('Hello World'),p('Hello World'),printf('Hello World'),print('Hello World'),1
+3,Easy,Which database is integrated by default inside Python?,MySQL,PostgreSQL,SQLite,MongoDB,SQLite,1
+4,Medium,What is the output of: print(type(1/2)) in Python 3?,<class 'int'>,<class 'float'>,<class 'double'>,<class 'num'>,<class 'float'>,2
+5,Medium,Which of the following is used to manage database transactions?,COMMIT and ROLLBACK,SELECT and INSERT,CREATE and DROP,GRANT and REVOKE,COMMIT and ROLLBACK,2
+6,Medium,What is the time complexity of searching in a Hash Map in average case?,O(1),O(log N),O(N),O(N log N),O(1),2
+7,Hard,Which of the following sorting algorithms is not stable in its typical implementation?,Merge Sort,Insertion Sort,Bubble Sort,Quick Sort,Quick Sort,3
+8,Hard,What is the purpose of 'sys.argv' in Python?,To store process ids,To import external modules,To access command line arguments,To print system paths,To access command line arguments,3
+9,Hard,Which ACID property ensures that a database transaction is completed entirely or not at all?,Atomicity,Consistency,Isolation,Durability,Atomicity,3
+
+--- CODING CHALLENGE QUESTIONS ---
+ID,Category,Difficulty,Question,Sample Input,Sample Output,Constraints
+1,Arrays,Easy,Write a program to reverse a given array of integers.,First line: integer N (size of array). Second line: N space-separated integers representing the array elements.,Space-separated reversed array.,"1 <= N <= 10^3
+-10^6 <= arr[i] <= 10^6"
+2,Strings,Easy,Write a program that takes a string and prints it in reverse.,A single line containing a string.,The reversed string.,String length <= 100 characters.
+3,Searching,Medium,"Perform linear search to find index of target key. Return index (0-indexed) if found, else return -1.",First line: N (array size). Second line: N space-separated integers. Third line: target integer.,Index of target or -1.,1 <= N <= 10^4
+4,Sorting,Medium,Sort an array of N integers in ascending order using Bubble Sort.,First line: N (size). Second line: N space-separated integers.,Space-separated sorted array.,1 <= N <= 100
+5,Recursion,Hard,"Compute the Nth Fibonacci number recursively (0-indexed: F(0)=0, F(1)=1, F(2)=1, F(3)=2...).",A single integer N.,Nth Fibonacci number.,0 <= N <= 30
+6,Linked List,Medium,"Simulate a linked list insertion and print all values. Given a list of inputs, append each to a linked list and output the list nodes separated by '->'.",First line: N (number of items). Second line: N space-separated elements.,Elements formatted with '->' in between.,1 <= N <= 100
+7,Stack & Queue,Medium,Check if parenthesized string has balanced braces using a Stack. Print 'Balanced' or 'Unbalanced'.,"A string of brackets: (), {}, [].",'Balanced' or 'Unbalanced'.,Length <= 1000
+8,Dynamic Programming,Hard,"Given N steps, find total unique ways to reach the top. You can climb 1 or 2 steps at a time. (Climbing Stairs).",An integer N.,Total ways.,1 <= N <= 40
